@@ -4,7 +4,7 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import silhouette_score
 
-st.title("👥 Customer Clustering")
+st.title("👥 Vendel's Customer Clustering")
 st.write("Which group does this customer belong to?")
 
 data = pd.DataFrame({
